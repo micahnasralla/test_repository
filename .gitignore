@@ -1,3 +1,9 @@
+# Data Files
+.csv
+.xlsx
+.xls
+.rds
+
 # History files
 .Rhistory
 .Rapp.history
@@ -47,3 +53,4 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+.positai
